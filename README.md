@@ -1,13 +1,10 @@
-### Hi there 👋
+### Hey, I'm MA 👋
 
-People call me MA. I'm
+Product engineer working at the intersection of **AI, SaaS, and product**, fully remote.
 
-- 🗺️ currently looking for remote work at the intersection of AI, SaaS, and Product Engineering.
-- 🔭 sunsetted IoT-enabled IDE for hardware at https://grandeur.dev in 2025.
-<!-- - 👯 looking to collaborate on the IDE for hardware project. -->
-<!-- - 🤔 I’m looking for help with the IDE for hardware, again! -->
-<!-- - 💬 Ask me about ... -->
-- 📫 Reach me at instanceofma@gmail.com
-- ⚡ Fun fact: I'm a foodie and I sing when I'm alone, sometimes not just when I'm alone :P.
+- 👷🏼‍♂️ Currently building [Ghiza](https://ghiza.instanceofma.com/en), a food database for the Pakistani market
+- 🔭 Previously built [Grandeur](https://grandeur.dev), an IoT-enabled IDE for hardware (sunsetted in 2025)
+- 📫 Say hi at contact@instanceofma.com
+- ⚡ Fun fact: I'm a foodie and I sing when I'm alone… and sometimes when I'm not alone :P
 
-more [here](https://instanceofma.com).
+More about me at [instanceofma.com](https://instanceofma.com).
